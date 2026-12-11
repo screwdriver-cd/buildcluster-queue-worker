@@ -42,14 +42,14 @@
     "sinon": "^15.0.0"
   },
   "dependencies": {
-    "@hapi/hapi": "^21.1.0",
+    "@hapi/hapi": "^21.4.14",
     "amqp-connection-manager": "^4.1.9",
     "amqplib": "^0.10.3",
     "config": "^3.3.8",
     "fs": "0.0.2",
     "fs-extra": "^11.1.0",
     "path": "^0.12.7",
-    "screwdriver-executor-k8s": "^17.3.4",
+    "screwdriver-executor-k8s": "^17.3.5",
     "screwdriver-executor-k8s-vm": "^5.0.0",
     "screwdriver-executor-router": "^5.0.0",
     "screwdriver-logger": "^3.0.0",
